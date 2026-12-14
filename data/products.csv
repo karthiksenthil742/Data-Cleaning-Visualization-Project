@@ -1,0 +1,14 @@
+Products dataset cleaned!,,,,,
+Product_ID            int64,,,,,
+Product_Name         object,,,,,
+Product_Category     object,,,,,
+Product_Cost        float64,,,,,
+Product_Price       float64,,,,,
+dtype: object,,,,,
+,,,,,
+,Product_ID,Product_Name,Product_Category,Product_Cost,Product_Price
+0,1,Action Figure,Toys,9.99,15.99
+1,2,Animal Figures,Toys,9.99,12.99
+2,3,Barrel O' Slime,Art & Crafts,1.99,3.99
+3,4,Chutes & Ladders,Games,9.99,12.99
+4,5,Classic Dominoes,Games,7.99,9.99

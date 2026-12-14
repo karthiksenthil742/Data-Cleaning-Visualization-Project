@@ -1,0 +1,10 @@
+Calendar dataset cleaned!,
+Date    datetime64[ns],
+dtype: object,
+,
+,Date
+0,01-01-22
+1,02-01-22
+2,03-01-22
+3,04-01-22
+4,05-01-22
